@@ -78,7 +78,7 @@ LTA DataMall ──every min──▶ collector.py ──▶ SQLite (raw polls)
 | `trips.py`          | Pure functions: GPS positions → bus tracks → rides and departures                                    |
 | `calendar_flags.py` | Singapore and Johor public holidays (`holidays` package), so they stay out of the typical values     |
 | `dashboard.py`      | Every 15 min: computes everything once, then writes the V1 page (static HTML, Plotly charts) and `data.json` for V2. Uploaded to a public bucket. No web server |
-| `web/`              | The V2 page: plain HTML, CSS and JavaScript (no framework, no build step), uPlot charts. Downloads `data.json` and draws it; all maths stays in tested Python |
+| `web/`              | The V2 page: plain HTML, CSS and JavaScript (no framework, no build step), uPlot charts. Downloads `data.json` and draws it; all maths stays in tested Python. Its look (colours, type, components, rules) is written down in [`DESIGN.md`](DESIGN.md) |
 | Weekly backup       | Database copied to a private bucket every Sunday, kept for 30 days                                   |
 | `quality_app.py`    | Local Streamlit app to inspect data quality from a database snapshot (not run on the VM)             |
 
